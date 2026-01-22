@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM | العطور الفاخرة</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        #menu-toggle:checked ~ .main-nav {
+            display: block;
+        }
+        #menu-toggle {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">AURUM</a>
+        
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </label>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="watches.html">الساعات</a></li>
+                <li><a href="perfumes.html" class="active">العطور</a></li>
+                <li><a href="story.html">قصتنا</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="register.html">تسجيل</a></li>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>عطور AURUM الفاخرة</h1>
+            <p>عبق الأناقة في كل رذاذ</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <h2 class="section-title">مجموعة العطور</h2>
+        
+        <div class="product-grid">
+            <!-- عطر 1 -->
+            <div class="product-card">
+                <img src="images/perfume1.jpg" alt="عطر Velvet Oud">
+                <div class="product-info">
+                    <h3>Velvet Oud</h3>
+                    <p>عطر خشبي شرقي، مزيج من العود والمسك</p>
+                    <div class="price">$320</div>
+                </div>
+            </div>
+            
+            <!-- عطر 2 -->
+            <div class="product-card">
+                <img src="images/perfume2.jpg" alt="عطر Golden Mist">
+                <div class="product-info">
+                    <h3>Golden Mist</h3>
+                    <p>عطر زهري فاخر، نوتات من الياسمين والورد</p>
+                    <div class="price">$280</div>
+                </div>
+            </div>
+            
+            <!-- عطر 3 -->
+            <div class="product-card">
+                <img src="images/perfume3.jpg" alt="عطر Night Bloom">
+                <div class="product-info">
+                    <h3>Night Bloom</h3>
+                    <p>عطر ليلي غامض، زنابق الليل والفانيلا</p>
+                    <div class="price">$350</div>
+                </div>
+            </div>
+            
+            <!-- عطر 4 -->
+            <div class="product-card">
+                <img src="images/perfume4.jpg" alt="عطر Ocean Breeze">
+                <div class="product-info">
+                    <h3>Ocean Breeze</h3>
+                    <p>عطر منعش، عطرية بحرية مع العنبر</p>
+                    <div class="price">$250</div>
+                </div>
+            </div>
+            
+            <!-- عطر 5 -->
+            <div class="product-card">
+                <img src="images/perfume5.jpg" alt="عطر Royal Musk">
+                <div class="product-info">
+                    <h3>Royal Musk</h3>
+                    <p>عطر مسكي ملكي، نقي وقوي</p>
+                    <div class="price">$400</div>
+                </div>
+            </div>
+            
+            <!-- عطر 6 -->
+            <div class="product-card">
+                <img src="images/perfume6.jpg" alt="عطر Desert Rose">
+                <div class="product-info">
+                    <h3>Desert Rose</h3>
+                    <p>عطر ترابي، ورد الصحراء مع الباتشولي</p>
+                    <div class="price">$300</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AURUM. جميع الحقوق محفوظة</p>
+        <p>عطور فاخرة تخلد في الذاكرة</p>
+    </footer>
+</body>
+</html>

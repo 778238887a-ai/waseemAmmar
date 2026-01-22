@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM | قصتنا</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        #menu-toggle:checked ~ .main-nav {
+            display: block;
+        }
+        #menu-toggle {
+            display: none;
+        }
+        
+        .story-content {
+            max-width: 800px;
+            margin: 0 auto;
+        }
+        
+        .story-section {
+            margin-bottom: 2rem;
+            background-color: #1a1a1a;
+            padding: 2rem;
+            border-radius: 8px;
+            border-left: 4px solid #d4af37;
+        }
+        
+        .story-section h3 {
+            color: #d4af37;
+            margin-bottom: 1rem;
+        }
+        
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .value-item {
+            background-color: #222;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+        }
+        
+        .value-item i {
+            color: #d4af37;
+            font-size: 2rem;
+            margin-bottom: 1rem;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">AURUM</a>
+        
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </label>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="watches.html">الساعات</a></li>
+                <li><a href="perfumes.html">العطور</a></li>
+                <li><a href="story.html" class="active">قصتنا</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="register.html">تسجيل</a></li>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>قصة AURUM</h1>
+            <p>فلسفة الفخامة الحقيقية منذ 2010</p>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="story-content">
+            <div class="story-section">
+                <h3><i class="fas fa-bullseye"></i> رؤيتنا</h3>
+                <p>ولدت AURUM من إيمان راسخ بأن الفخامة الحقيقية تكمن في الجودة وليس الكمية، في التفاصيل وليس المظهر.</p>
+            </div>
+            
+            <div class="story-section">
+                <h3><i class="fas fa-hand-sparkles"></i> مهمتنا</h3>
+                <p>نحن لا نبيع ساعات أو عطوراً فحسب، بل نقدم قطعاً فنية تروي قصصاً، تصاحبك في رحلتك، وتصبح جزءاً من إرثك.</p>
+            </div>
+            
+            <div class="story-section">
+                <h3><i class="fas fa-heart"></i> قيمنا الأساسية</h3>
+                <div class="values-grid">
+                    <div class="value-item">
+                        <i class="fas fa-gem"></i>
+                        <h4>الإتقان</h4>
+                        <p>لا نقبل بأقل من الكمال</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-fingerprint"></i>
+                        <h4>الأصالة</h4>
+                        <p>كل قطعة تحمل هويتها</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-leaf"></i>
+                        <h4>الاستدامة</h4>
+                        <p>نصنع ليظل، لا ليذهب</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AURUM. جميع الحقوق محفوظة</p>
+        <p>صنع بفخر في سويسرا</p>
+    </footer>
+</body>
+</html>

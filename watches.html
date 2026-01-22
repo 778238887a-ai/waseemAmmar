@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM | الساعات الفاخرة</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        #menu-toggle:checked ~ .main-nav {
+            display: block;
+        }
+        #menu-toggle {
+            display: none;
+        }
+    </style>
+
+	
+<body>
+    <header>
+        <a href="index.html" class="logo">AURUM</a>
+        
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </label>
+        
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="watches.html" class="active">الساعات</a></li>
+                <li><a href="perfumes.html">العطور</a></li>
+                <li><a href="story.html">قصتنا</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="register.html">تسجيل</a></li>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>ساعات AURUM الفاخرة</h1>
+            <p>إتقان الزمن في كل تفصيل</p>
+	
+        </div>
+    </section>	
+    
+    <section class="section">
+        <h2 class="section-title">مجموعة الساعات</h2>
+        
+        <!-- Flexbox لعرض المنتجات -->
+        <div class="product-grid">
+            <!-- ساعة 1 -->
+            <div class="product-card">
+                <img src="images/watch1.jpg" alt="ساعة Noir Gold">
+                <div class="product-info">
+                    <h3>Noir Gold</h3>
+                    <p>ذهبي عيار 18 قيراط، حركة أوتوماتيكية</p>
+                    <div class="price">$4,800</div>
+                </div>
+            </div>
+            
+            <!-- ساعة 2 -->
+            <div class="product-card">
+                <img src="images/watch2.jpg" alt="ساعة Midnight Steel">
+                <div class="product-info">
+                    <h3>Midnight Steel</h3>
+                    <p>فولاذ مقاوم للصدأ، حركة كوارتز دقيقة</p>
+                    <div class="price">$3,950</div>
+                </div>
+            </div>
+            
+            <!-- ساعة 3 -->
+            <div class="product-card">
+                <img src="images/watch3.jpg" alt="ساعة Imperial Edition">
+                <div class="product-info">
+                    <h3>Imperial Edition</h3>
+                    <p>إصدار محدود، مرصع بالماس</p>
+                    <div class="price">$12,500</div>
+                </div>
+            </div>
+            
+            <!-- ساعة 4 -->
+            <div class="product-card">
+                <img src="images/watch4.jpg" alt="ساعة Classic Leather">
+                <div class="product-info">
+                    <h3>Classic Leather</h3>
+                    <p>جلد التمساح الفاخر، تصميم كلاسيكي</p>
+                    <div class="price">$2,800</div>
+                </div>
+            </div>
+            
+            <!-- ساعة 5 -->
+            <div class="product-card">
+                <img src="images/watch5.jpg" alt="ساعة Sapphire Blue">
+                <div class="product-info">
+                    <h3>Sapphire Blue</h3>
+                    <p>زفير أزرق، مقاومة للخدوش</p>
+                    <div class="price">$3,200</div>
+                </div>
+            </div>
+            
+            <!-- ساعة 6 -->
+            <div class="product-card">
+                <img src="images/watch6.jpg" alt="ساعة Platinum Elite">
+                <div class="product-info">
+                    <h3>Platinum Elite</h3>
+                    <p>بلاتينيوم نقي، إصدار خاص</p>
+                    <div class="price">$18,000</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 AURUM. جميع الحقوق محفوظة</p>
+        <p>ساعات فاخرة تعبر عن الإرث والأناقة</p>
+    </footer>
+</body>
+</html>

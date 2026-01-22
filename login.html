@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM | تسجيل الدخول</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        #menu-toggle:checked ~ .main-nav {
+            display: block;
+        }
+        #menu-toggle {
+            display: none;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">AURUM</a>
+        
+        <!-- زر القائمة للجوال -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </label>
+        
+        <!-- التنقل -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html">الرئيسية</a></li>
+                <li><a href="watches.html">الساعات</a></li>
+                <li><a href="perfumes.html">العطور</a></li>
+                <li><a href="story.html">قصتنا</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="register.html">تسجيل</a></li>
+                <li><a href="login.html" class="active">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>تسجيل الدخول</h1>
+            <p>سجل الدخول إلى حسابك للوصول إلى مزايا العضوية الحصرية</p>
+        </div>
+    </section>
+
+    <!-- Login Form -->
+    <section class="section">
+        <div class="form-container">
+            <!-- الانتقال إلى index.html عند الضغط على Submit -->
+            <form action="index.html" method="GET">
+                <div class="form-group">
+                    <label for="email"><i class="fas fa-envelope"></i> البريد الإلكتروني</label>
+                    <input type="email" id="email" name="email" 
+                           placeholder="أدخل بريدك الإلكتروني"
+                           required
+                           pattern="[a-z0-9._%+-]+@[a-z0-9.-]+\.[a-z]{2,}$">
+                </div>
+
+                <div class="form-group">
+                    <label for="password"><i class="fas fa-lock"></i> كلمة المرور</label>
+                    <input type="password" id="password" name="password" 
+                           placeholder="أدخل كلمة المرور"
+                           required
+                           minlength="8">
+                </div>
+
+                <div style="margin-bottom: 1.5rem;">
+                    <input type="checkbox" id="remember" name="remember">
+                    <label for="remember">تذكرني</label>
+                </div>
+
+                <button type="submit" class="btn" style="width: 100%;">
+                    <i class="fas fa-sign-in-alt"></i> تسجيل الدخول
+                </button>
+
+                <div style="text-align: center; margin-top: 1.5rem;">
+                    <p>
+                        ليس لديك حساب؟ <a href="register.html" style="color: #d4af37;">سجل الآن</a>
+                    </p>
+                    <p>
+                        <a href="#" style="color: #d4af37;">نسيت كلمة المرور؟</a>
+                    </p>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2026 AURUM. جميع الحقوق محفوظة</p>
+        <p>أمان وخصوصية | تجربة تسوق فاخرة</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AURUM | فخامة الساعات والعطور</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        /* CSS للقائمة المنزلقة بدون JS */
+        #menu-toggle:checked ~ .main-nav {
+            display: block;
+        }
+        #menu-toggle {
+            display: none;
+        }
+    </style>
+
+	
+<body>
+    <!-- Header -->
+    <header>
+        <a href="index.html" class="logo">AURUM</a>
+        
+        <!-- زر القائمة للجوال -->
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-toggle">
+            <i class="fas fa-bars"></i>
+        </label>
+        
+        <!-- التنقل -->
+        <nav class="main-nav">
+            <ul>
+                <li><a href="index.html" class="active">الرئيسية</a></li>
+                <li><a href="watches.html">الساعات</a></li>
+                <li><a href="perfumes.html">العطور</a></li>
+                <li><a href="story.html">قصتنا</a></li>
+                <li><a href="contact.html">تواصل معنا</a></li>
+                <li><a href="register.html">تسجيل</a></li>
+                <li><a href="login.html">تسجيل الدخول</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>جوهر الفخامة</h1>
+            <p>مجموعة مختارة بعناية من الساعات الفاخرة والعطور الراقية</p>
+            <a href="#products" class="btn">استكشف المجموعة</a>
+        </div>
+    </section>
+
+    <!-- Carousel Section -->
+    <section class="section">
+        <h2 class="section-title">معرض المنتجات</h2>
+        <div>
+<!-- أضف هذا القسم في أي صفحة تريد (مثل index.html بعد قسم Hero) -->
+<section class="wow-slider-section">
+    <h2 class="section-title">تجربة فاخرة</h2>
+    
+    <div class="wow-slider-container">
+        <!-- الصور في الزوايا -->
+        <div class="corner-images">
+            <div class="corner-img top-left">
+                <img src="images/watch1.jpg" alt="ساعة فاخرة">
+                <div class="corner-label">ساعة</div>
+            </div>
+            <div class="corner-img top-right">
+                <img src="images/perfume1.jpg" alt="عطر فاخر">
+                <div class="corner-label">عطر</div>
+            </div>
+            <div class="corner-img bottom-left">
+                <img src="images/perfume2.jpg" alt="عطر فاخر">
+                <div class="corner-label">عطر</div>
+            </div>
+            <div class="corner-img bottom-right">
+                <img src="images/watch2.jpg" alt="ساعة فاخرة">
+                <div class="corner-label">ساعة</div>
+            </div>
+        </div>
+        
+        <!-- المربع في المنتصف (حيث سيتم إضافة WOW Slider) -->
+        <div class="wow-slider-box" id="wow-slider-placeholder">
+            <!-- هذا المكان مخصص لـ WOW Slider -->
+            <div class="slider-placeholder">
+                <i class="fas fa-sliders-h"></i>
+                
+            </div>
+        
+	<div>
+        
+    </div>
+        </div>
+	
+    <!-- Products Preview -->
+    <section class="section" id="products">
+        <h2 class="section-title">أفضل المنتجات</h2>
+        <div class="product-grid">
+            <div class="product-card">
+                <img src="images/watch2.jpg" alt="ساعة Noir Gold">
+                <div class="product-info">
+                    <h3>Noir Gold</h3>
+                    <p>ساعة فاخرة مصنوعة يدوياً من الذهب عيار 18 قيراط</p>
+                    <div class="price">$4,800</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/perfume2.jpg" alt="عطر Velvet Oud">
+                <div class="product-info">
+                    <h3>Velvet Oud</h3>
+                    <p>عطر فاخر يجمع بين العود الغني والمسك النادر</p>
+                    <div class="price">$320</div>
+                </div>
+            </div>
+            <div class="product-card">
+                <img src="images/watch3.jpg" alt="ساعة Midnight Steel">
+                <div class="product-info">
+                    <h3>Midnight Steel</h3>
+                    <p>ساعة أنيقة من الفولاذ المقاوم للصدأ</p>
+                    <div class="price">$3,950</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2024 AURUM. جميع الحقوق محفوظة</p>
+        <p>فخامة خالدة، مصنوعة بقصد</p>
+    </footer>
+</body>
+</html>
